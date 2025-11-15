@@ -10,4 +10,15 @@ f=[]
 for i in e.split(" "):
     f.append(int(i))
 print(f)'''
+"""Adding concept of characters"""
+name=input("Please enter the name")
+print(name)
+print(name.capitalize())
+print(name.upper())
+print(name.lower())
+print(name.title())
+print(len(name))
+print(name.count('r'))
+print(name.find('r'))
+print(name.replace('ravi','teja'))
 
