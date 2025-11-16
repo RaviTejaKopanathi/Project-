@@ -21,5 +21,15 @@ print(len(name))
 print(name.count('r'))
 print(name.find('r'))
 print(name.replace('ravi','teja'))'''
-
+#List functions
+#Accepting input from user
+lst1=input("Please enter the list of values with the help of spaces in between")
+lst1=lst1.split(" ")
+print(lst1)
+var1=lst1.pop()
+print(var1)
+lst1.append(var1)
+print(lst1)
+lst1.remove("ravi")
+print(lst1)
 
